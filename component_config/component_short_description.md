@@ -1,1 +1,1 @@
-Google Translate allows to translate text into any supported language.
+Translates input table text via the Google Translation API.
